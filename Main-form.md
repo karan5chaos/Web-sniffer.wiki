@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/38853591/177001666-04b63f3d-a34e-4a4c-88db-a5c8466c76cc.png)
+![image](https://user-images.githubusercontent.com/38853591/177001924-d6ad6a79-026c-48e4-ba42-eb0e6f72a76b.png)
 
 The main page is where the users will directly interact with the application. Majority of the features are housed in this form.
 The form consists of two sections.
