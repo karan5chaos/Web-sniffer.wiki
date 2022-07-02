@@ -11,7 +11,7 @@ For NEXT school users, google drive integration is also available.
 
 ## Topics
 * [Main form.](https://github.com/karan5chaos/Web-sniffer/wiki/Main-page)
-* Saving pages for offline use.
+* [Saving pages for offline use.](https://github.com/karan5chaos/Web-sniffer/wiki/Saving-pages-for-offline-use)
 * Offline pages manager.
 * Settings page.
 * Adding and deleting links.
